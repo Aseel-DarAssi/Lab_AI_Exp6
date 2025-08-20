@@ -1,1 +1,14 @@
-# Lab_AI_Exp6
+# Experiment 6 - Artificial Neural Networks
+
+## Description
+Experiment 6 focuses on **Artificial Neural Networks (ANNs)** using Python. It covers the fundamentals of ANNs, including **Feedforward Neural Networks (FNNs)**, perceptrons, **Multi-Layer Perceptrons (MLPs)**, activation functions, forward and backward propagation, gradient descent training, and implements a **Perceptron classifier** in Python using **Stochastic Gradient Descent (SGD)**.
+
+## Contents
+- Introduction to ANNs
+- FNNs Architecture
+- Perceptrons and MLPs
+- Activation Functions
+- Forward and Backward Propagation
+- Gradient Descent and Backpropagation
+- Python Implementation of a Perceptron Classifier
+- Training and Testing using SGD
