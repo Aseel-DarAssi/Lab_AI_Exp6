@@ -12,3 +12,10 @@ Experiment 6 focuses on **Artificial Neural Networks (ANNs)** using Python. It c
 - Gradient Descent and Backpropagation
 - Python Implementation of a Perceptron Classifier
 - Training and Testing using SGD
+
+  ## Learning Outcomes
+
+- Understand the architecture of Artificial Neural Networks.
+- Explore perceptrons and activation functions.
+- Understand forward and backward propagation.
+- Apply Stochastic Gradient Descent (SGD) for model training.
